@@ -12,6 +12,8 @@ from pyspark.sql import SparkSession
 from pyspark.sql.functions import col, trim, upper
 from pyspark.sql.types import *
 
+import utils.transport
+import utils.session
 # =====================================================
 # 1. PARAMETROS
 # =====================================================
